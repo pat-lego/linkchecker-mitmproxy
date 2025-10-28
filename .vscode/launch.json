@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.adobe.support.aem.linkchecker.Main",
+            "projectName": "linkchecker"
+        },
+        {
+            "type": "java",
+            "name": "Debug (Attach) - AEM",
+            "request": "attach",
+            "port": 8000,
+            "hostName": "localhost",
+            "projectName": "Debug (Attach) - AEM"
+        }
+    ]
+}
